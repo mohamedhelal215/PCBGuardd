@@ -101,7 +101,8 @@ Run all commands from the project root.
 Clone the repository:
 
 ```bash
-git clone https://github.com/mohamedhelal215/PCBGuard.git
+get:
+https://github.com/mohamedhelal215/PCBGuardd
 cd PCBGuard
 ```
 

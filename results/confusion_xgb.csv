@@ -1,0 +1,7 @@
+,copper,mousebite,open,pin-hole,short,spur
+copper,455,3,1,2,0,3
+mousebite,0,552,21,8,1,4
+open,0,58,594,3,2,2
+pin-hole,0,18,2,450,0,0
+short,1,6,5,1,451,14
+spur,3,10,0,0,17,453

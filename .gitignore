@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+Dataset/raw/
+Dataset/processed/
+.ipynb_checkpoints/
+.vscode/
+*.log
+.env
+.streamlit/secrets.toml
